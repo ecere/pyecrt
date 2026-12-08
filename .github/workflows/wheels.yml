@@ -57,7 +57,7 @@ jobs:
             # since commands are executed in a UNIX-like shell expecting 'mkdir -p'
             CIBW_ENVIRONMENT: "MSYSCON=y"
             CIBW_BUILD_VERBOSITY: 1
-            CIBW_REPAIR_WHEEL_COMMAND_WINDOWS: "delvewheel repair --add-path eC/obj/win32/bin -w {dest_dir} {wheel}"
+            CIBW_REPAIR_WHEEL_COMMAND_WINDOWS: "delvewheel repair --add-path eC/obj/win32/bin --exclude ecrt.dll -w {dest_dir} {wheel}"
 
         #   CIBW_SOME_OPTION: value
         #   CIBW_BEFORE_BUILD: |
